@@ -1,0 +1,2 @@
+"""E-commerce scraper module."""
+
